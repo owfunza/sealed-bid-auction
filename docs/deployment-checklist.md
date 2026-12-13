@@ -22,3 +22,10 @@
 - Confirm `bidderCount()` increases after the first commitment.
 - Confirm `finalize()` reverts before `revealEnd`.
 - Confirm `cancel()` is callable only by the beneficiary.
+
+## Settlement checks
+
+- Finalize only after the reveal window closes.
+- Confirm the winner and amount from `AuctionFinalized`.
+- Confirm losing bidders can call `withdraw()`.
+- Confirm a cancelled auction credits the leading bidder before refunds.
